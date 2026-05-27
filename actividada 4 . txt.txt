@@ -1,0 +1,17 @@
+ACTIVIDAD 4
+
+PREGUNTA 1
+RESPUESTA: B
+Un entorno que permite ejecutar JavaScript en el servido.
+
+PREGUNTA 2
+RESPUESTA:B
+Inicializa un proyecto Node.js creando el archivo package.json
+
+PREGUNTA 3
+RESPUESTA:B
+Un framework para construir servidores y APIs en Node.js
+ 
+PREGUNTA 4
+RESPUESTA:B
+Define cómo responde el servidor cuando un usuario accede a una Url
